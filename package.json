@@ -1,0 +1,16 @@
+{
+  "name": "currency-conversion-api",
+  "version": "1.0.0",
+  "description": "Currency Conversion API - HTTP Module vs Express.js Comparison",
+  "main": "http-server.js",
+  "scripts": {
+    "start-http": "node http-server.js",
+    "start-express": "node express-server.js"
+  },
+  "keywords": ["nodejs", "express", "api", "http"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
